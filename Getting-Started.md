@@ -49,23 +49,3 @@ var evaluatedExpr=context.Evaluate(buildedExpr);
 ```
 
 最后得到的 `evaluatedExpr` 是一个 `IExpr` 对象作为计算结果。
-
-## Other
-
-### Future of Kingfisher
-
-I want to keep Kingfisher slim. This framework will focus on providing a simple solution for image downloading and caching. But that does not mean the framework will not be improved. Kingfisher is far away from perfect, and necessary and useful features will be added later to make it better.
-
-### About the logo
-
-The logo of Kingfisher is inspired by [Tangram (七巧板)](http://en.wikipedia.org/wiki/Tangram), a dissection puzzle consisting of seven flat shapes from China. I believe she's a kingfisher bird instead of a swift, but someone insists that she is a pigeon. I guess I should give her a name. Hi, guys, do you have any suggestion?
-
-### Contact
-
-Follow and contact me on [Twitter](http://twitter.com/onevcat) or [Sina Weibo](http://weibo.com/onevcat). If you find an issue, just [open a ticket](https://github.com/onevcat/Kingfisher/issues/new) on it. Pull requests are warmly welcome as well.
-
-### License
-
-Kingfisher is released under the MIT license. See [LICENSE](https://github.com/onevcat/Kingfisher/blob/master/LICENSE) for details.
-
-
