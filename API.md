@@ -42,8 +42,8 @@
 
 + **NativeExprValue** : IValue
 + **ConcreteValue** : IValue,IHasValue
-    + ReadOnlyConcreteValue
-    + CollectionItemValue
+    + **ReadOnlyConcreteValue**
+    + **CollectionItemValue**
 + **FunctionValue** : ICallableValue,IContentValue
     + **PreFunctionValue**
     + **RuntimeFunctionValue**
@@ -59,13 +59,36 @@
 + **EnumeratorValue** : IAccessibleValue,IEnumerableValue
     + **PreEnumeratorValue**
 
+### Parser Part
+
++ **TokenChecker**
+    + **TokenCheckerSelector** 
+    + **RealNumberTokenChecker**
+    + **OperatorTokenChecker**
+    + **VariableTokenChecker**
+    + **StringTokenChecker**
+    
 ## Exceptions
 + **ExprException**
     + **UndefinedExecuteException**
     + **EvaluateException**
         + **UncertainArgumentException**
         + **NotValueException**
+        + **ChangeReadOnlyValueException**
+        + **AccessFailedException**
+        + **CallFailedException**
+        + **IndexFailedException**
+        + **ContentFailedException**
+        + **InvalidExpressionException**
+        + **WrongArgumentCountException**
+        + **UncertainArgumentException**
     + **ParseException**
+        + **RelatedExpressionNotFoundException**
+        + **IncompleteExpressionException**
+        + **UnexpectedExpressionException**
+        + **ExtraBracketException**
+        + **UnrecognizedTokenException**
++ **IgnoredException**
 
 ## Operations
 > iExpr.Exprs.Core
